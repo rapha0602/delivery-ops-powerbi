@@ -1,0 +1,1 @@
+Abra o Power BI Desktop e salve o projeto como .pbip dentro desta pasta (pbip/).

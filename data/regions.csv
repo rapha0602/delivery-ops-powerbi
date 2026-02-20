@@ -1,0 +1,26 @@
+region_id,region_name,city,state,base_km_factor,traffic_factor
+1,Região 1,Belo Horizonte,MG,0.82,1.15
+2,Região 2,Contagem,MG,0.91,0.99
+3,Região 3,Belo Horizonte,MG,1.27,0.93
+4,Região 4,Belo Horizonte,MG,0.97,1.35
+5,Região 5,Belo Horizonte,MG,1.25,1.54
+6,Região 6,Nova Lima,MG,0.98,1.43
+7,Região 7,Belo Horizonte,MG,1.41,1.04
+8,Região 8,Nova Lima,MG,1.07,1.04
+9,Região 9,Betim,MG,0.88,1.24
+10,Região 10,Betim,MG,1.48,1.44
+11,Região 11,Belo Horizonte,MG,1.38,1.38
+12,Região 12,Nova Lima,MG,0.86,1.16
+13,Região 13,Betim,MG,1.26,1.53
+14,Região 14,Belo Horizonte,MG,1.33,1.6
+15,Região 15,Belo Horizonte,MG,1.48,1.68
+16,Região 16,Nova Lima,MG,1.02,1.47
+17,Região 17,Betim,MG,0.93,1.22
+18,Região 18,Betim,MG,1.36,1.52
+19,Região 19,Belo Horizonte,MG,1.29,1.05
+20,Região 20,Contagem,MG,0.93,1.24
+21,Região 21,Contagem,MG,1.35,1.66
+22,Região 22,Belo Horizonte,MG,0.98,0.93
+23,Região 23,Betim,MG,1.12,0.96
+24,Região 24,Betim,MG,0.97,1.35
+25,Região 25,Nova Lima,MG,0.91,1.03

@@ -1,0 +1,12 @@
+# Power BI
+*.pbix
+**/.pbi/
+**/.pbi.cache/
+**/Cache/
+**/AnalysisServicesWorkspaces/
+*.tmp
+*.log
+
+# Python
+__pycache__/
+.venv/
